@@ -1,153 +1,12 @@
 
-
-PDSNDLP021.pdf
-PDF
-Convert documents in html cs js in single file
-
-Conversion completed
-I converted your PDF (PDSNDLP021.pdf) into a single standalone HTML file containing:
-
-HTML – Document structure
-
-CSS – Styling and responsive layout
-
-JavaScript – Edit details and print functionality
-
-Print / Save as PDF option
-
-No external libraries required
-
-IT_Asset_Inventory_PDSNDLP021.html
-
-Single HTML + CSS + JS file
-
-Download HTML file⁠
-
-Open it in Chrome or Edge. You can edit the asset details and print the document.
-
-
-IT_Asset_Inventory_PDSNDLP021.html
-HTML
-add company name powerdrive and add add create ticket botton user href https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=1NzENspGHUq8oQRQ0U_sD2__u3yT4A1Khemgx9AlZ2pUQlVTSTNNN04xWDZCUzM5SkVGSlA5Q0hZWS4u&origin=QRCode    also make mobile friendly
-
-
-
-Updated successfully
-Your Powerdrive IT Asset Inventory webpage now includes:
-
-POWERDRIVE company branding.
-
-Create Ticket button connected to your Microsoft Form.
-
-Mobile-friendly responsive design.
-
-Edit Details functionality.
-
-Print / Save as PDF functionality.
-
-Improved layout for mobile, tablet and desktop.
-
-POWERDRIVE
-IT Asset Inventory Card
-
-HP ZBook 15 G5
-
-Asset Tag: PDSNDLP021
-
-Create Ticket
-
-Microsoft Forms
-The button opens your ticket form in a new tab.
-
-Open Microsoft Ticket Form
-
-Download updated HTML
-
-Download Powerdrive Asset Inventory⁠
-
-All HTML, CSS and JavaScript are included in one file. No separate files or installation required.
-
-
-Powerdrive_IT_Asset_Inventory_PDSNDLP021.html
-HTML
-remove edit details botton
-
-Updated
-Removed the Edit Details button and its JavaScript functionality.
-
-The following remain:
-
-POWERDRIVE branding
-
-Create Ticket button (Microsoft Forms)
-
-Mobile-friendly responsive layout
-
-Print / Save as PDF
-
-Download Updated Powerdrive HTML⁠
-
-
-Powerdrive_IT_Asset_Inventory_PDSNDLP021.html
-HTML
-print and save as button is not working and provived source code also
-
-
-Fixed! I found the issue: the previous JavaScript contained leftover code from the removed Edit Details button. This caused a JavaScript syntax error, preventing the print functionality from running.
-
-JavaScript error fixed
-Updated features
-Print – Opens the browser print dialog.
-
-Save as PDF – Opens the print dialog; select Save as PDF as the destination.
-
-Create Ticket – Opens your Microsoft Forms ticket form.
-
-Mobile-friendly responsive design.
-
-POWERDRIVE branding.
-
-Edit Details button remains removed.
-
-Download files
-Complete HTML file
-
-HTML + CSS + JavaScript in one file
-Download HTML⁠
-
-Complete source code
-
-Editable source code in TXT format
-Download Source Code⁠
-
-Important: How to save as PDF
-Open the HTML file in Chrome or Edge.
-
-Click Save as PDF.
-
-Select Save as PDF under Destination.
-
-Click Save and choose your folder.
-
-Note: Browsers do not allow websites to silently save PDFs. The user must confirm the save location in the browser dialog.
-
-
-Powerdrive_IT_Asset_Inventory_PDSNDLP021.html
-HTML
-
-Powerdrive_IT_Asset_Inventory_Source_Code.txt
-Document
-
-
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#123b78">
-  <title>Powerdrive | IT Asset Inventory - PDSNDLP021</title>
+  <title>Powerdrive | IT Asset Inventory</title>
+
   <style>
     :root {
       --ink: #172033;
@@ -156,7 +15,11 @@ Document
       --accent: #155eef;
       --surface: #f5f8fc;
     }
-    * { box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       padding: 32px 16px;
@@ -164,35 +27,45 @@ Document
       color: var(--ink);
       font-family: Arial, Helvetica, sans-serif;
     }
+
     .page {
       width: min(900px, 100%);
       margin: 0 auto;
       background: #fff;
       border: 1px solid var(--line);
       border-radius: 14px;
-      box-shadow: 0 12px 32px rgba(15, 23, 42, .08);
+      box-shadow: 0 12px 32px rgba(15,23,42,.08);
       overflow: hidden;
     }
+
+    /* Company Header */
+
     .page-header {
       padding: 28px 32px;
-      color: #fff;
-      background: linear-gradient(120deg, #123b78, #1768c5);
+      color: white;
+      background: linear-gradient(120deg,#123b78,#1768c5);
     }
+
     .company-name {
       margin: 0 0 10px;
       font-size: 14px;
       font-weight: 800;
       letter-spacing: .18em;
     }
+
     .eyebrow {
       margin: 0 0 8px;
       font-size: 12px;
       font-weight: 700;
       letter-spacing: .14em;
       text-transform: uppercase;
-      opacity: .85;
     }
-    h1 { margin: 0; font-size: clamp(22px, 4vw, 30px); }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(22px,4vw,30px);
+    }
+
     .asset-meta {
       display: flex;
       flex-wrap: wrap;
@@ -200,27 +73,40 @@ Document
       margin-top: 18px;
       font-size: 14px;
     }
-    .asset-meta strong { color: #dbeafe; margin-right: 6px; }
-    main { padding: 28px 32px 34px; }
+
+    .asset-meta strong {
+      color: #dbeafe;
+      margin-right: 6px;
+    }
+
+    /* Asset Information */
+
+    main {
+      padding: 28px 32px 34px;
+    }
+
     h2 {
       margin: 0 0 18px;
       font-size: 16px;
       letter-spacing: .04em;
       text-transform: uppercase;
     }
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(2,minmax(0,1fr));
       gap: 14px;
     }
+
     .field {
       min-height: 82px;
       padding: 15px 16px;
       border: 1px solid var(--line);
       border-radius: 10px;
-      background: #fff;
+      background: white;
       break-inside: avoid;
     }
+
     .label {
       display: block;
       margin-bottom: 8px;
@@ -230,11 +116,13 @@ Document
       letter-spacing: .08em;
       text-transform: uppercase;
     }
+
     .value {
       font-size: 15px;
       font-weight: 600;
       overflow-wrap: anywhere;
     }
+
     .status {
       display: inline-block;
       padding: 5px 10px;
@@ -244,21 +132,27 @@ Document
       font-size: 13px;
       font-weight: 700;
     }
+
     footer {
       padding: 14px 32px;
       border-top: 1px solid var(--line);
       color: var(--muted);
       font-size: 12px;
     }
+
+    /* Buttons */
+
     .actions {
       display: flex;
       justify-content: flex-end;
       flex-wrap: wrap;
       gap: 10px;
       margin: 0 auto 16px;
-      width: min(900px, 100%);
+      width: min(900px,100%);
     }
-    .action-button, .ticket-button {
+
+    .action-button,
+    .ticket-button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -266,41 +160,97 @@ Document
       border: 0;
       border-radius: 8px;
       padding: 10px 16px;
-      color: #fff;
+      color: white;
       font-size: 14px;
       font-weight: 700;
       text-decoration: none;
       text-align: center;
       cursor: pointer;
     }
-    .ticket-button { background: #0f766e; }
-    .action-button { background: var(--accent); }
-    .action-button.secondary { background: #334155; }
-    .action-button:hover, .ticket-button:hover { filter: brightness(.94); }
-    .action-button:focus-visible, .ticket-button:focus-visible {
+
+    .ticket-button {
+      background: #0f766e;
+    }
+
+    .action-button {
+      background: var(--accent);
+    }
+
+    .action-button.secondary {
+      background: #334155;
+    }
+
+    .action-button:hover,
+    .ticket-button:hover {
+      filter: brightness(.94);
+    }
+
+    .action-button:focus-visible,
+    .ticket-button:focus-visible {
       outline: 3px solid #fbbf24;
       outline-offset: 3px;
     }
+
+    /* Mobile Responsive */
+
     @media (max-width: 600px) {
-      body { padding: 14px 10px; }
-      .page-header, main { padding: 22px 18px; }
-      footer { padding: 14px 18px; }
-      .grid { grid-template-columns: 1fr; gap: 10px; }
-      .field { min-height: 70px; }
-      .asset-meta { flex-direction: column; gap: 8px; }
-      .actions { flex-direction: column; }
-      .actions > * { width: 100%; }
+      body {
+        padding: 14px 10px;
+      }
+
+      .page-header,
+      main {
+        padding: 22px 18px;
+      }
+
+      footer {
+        padding: 14px 18px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .field {
+        min-height: 70px;
+      }
+
+      .asset-meta {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+
+      .actions > * {
+        width: 100%;
+      }
     }
+
+    /* Print and PDF */
+
     @media print {
-      @page { size: A4; margin: 12mm; }
-      html, body {
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+
+      html,
+      body {
         margin: 0 !important;
         padding: 0 !important;
-        background: #fff !important;
+        background: white !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
-      .actions { display: none !important; }
+
+      .actions {
+        display: none !important;
+      }
+
       .page {
         width: 100%;
         margin: 0;
@@ -309,67 +259,198 @@ Document
         box-shadow: none;
         overflow: visible;
       }
-      .page-header { background: #164b88 !important; }
-      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .field { min-height: 70px; }
-      footer { padding-left: 0; padding-right: 0; }
+
+      .page-header {
+        background: #164b88 !important;
+      }
+
+      .grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+      }
+
+      .field {
+        min-height: 70px;
+      }
+
+      footer {
+        padding-left: 0;
+        padding-right: 0;
+      }
     }
   </style>
 </head>
+
 <body>
+
+  <!-- Action Buttons -->
+
   <nav class="actions" aria-label="Document actions">
-    <a class="ticket-button"
-       href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=1NzENspGHUq8oQRQ0U_sD2__u3yT4A1Khemgx9AlZ2pUQlVTSTNNN04xWDZCUzM5SkVGSlA5Q0hZWS4u&amp;origin=QRCode"
-       target="_blank" rel="noopener noreferrer">Create Ticket</a>
-    <button class="action-button" id="printBtn" type="button">Print</button>
-    <button class="action-button secondary" id="savePdfBtn" type="button">Save as PDF</button>
+
+    <a
+      class="ticket-button"
+      href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=1NzENspGHUq8oQRQ0U_sD2__u3yT4A1Khemgx9AlZ2pUQlVTSTNNN04xWDZCUzM5SkVGSlA5Q0hZWS4u&amp;origin=QRCode"
+      target="_blank"
+      rel="noopener noreferrer">
+      Create Ticket
+    </a>
+
+    <button
+      class="action-button"
+      id="printBtn"
+      type="button">
+      Print
+    </button>
+
+    <button
+      class="action-button secondary"
+      id="savePdfBtn"
+      type="button">
+      Save as PDF
+    </button>
+
   </nav>
 
+  <!-- Main Asset Card -->
+
   <article class="page">
+
     <header class="page-header">
+
       <p class="company-name">POWERDRIVE</p>
-      <p class="eyebrow">IT Asset Inventory Card</p>
-      <h1>HP ZBook 15 G5 Mobile Workstation</h1>
+
+      <p class="eyebrow">
+        IT Asset Inventory Card
+      </p>
+
+      <h1>
+        HP ZBook 15 G5 Mobile Workstation
+      </h1>
+
       <div class="asset-meta">
-        <span><strong>Asset Tag</strong> PDSNDLP021</span>
-        <span><strong>Serial No.</strong> 5CD8387YT7</span>
+
+        <span>
+          <strong>Asset Tag</strong>
+          PDSNDLP021
+        </span>
+
+        <span>
+          <strong>Serial No.</strong>
+          5CD8387YT7
+        </span>
+
       </div>
+
     </header>
 
     <main>
+
       <h2>Asset Information</h2>
+
       <section class="grid" aria-label="Asset information">
-        <div class="field"><span class="label">Asset Type</span><div class="value">Laptop</div></div>
-        <div class="field"><span class="label">Status</span><div class="value"><span class="status">Allocated</span></div></div>
-        <div class="field"><span class="label">Make &amp; Model</span><div class="value">HP : HP ZBook 15 G5 Mobile Workstation</div></div>
-        <div class="field"><span class="label">Serial No.</span><div class="value">5CD8387YT7</div></div>
-        <div class="field"><span class="label">Employee</span><div class="value">Nidhi.Vakil</div></div>
-        <div class="field"><span class="label">Department</span><div class="value">IT Development</div></div>
-        <div class="field"><span class="label">Location</span><div class="value">Ahmedabad HO</div></div>
-        <div class="field"><span class="label">Allocation Date</span><div class="value">30-11-2026</div></div>
-        <div class="field"><span class="label">Processor</span><div class="value">I5 8th Gen (4 Graphics)</div></div>
-        <div class="field"><span class="label">Memory</span><div class="value">24 GB</div></div>
-        <div class="field"><span class="label">Storage</span><div class="value">1500 GB</div></div>
-        <div class="field"><span class="label">Can Carry</span><div class="value">Yes</div></div>
+
+        <div class="field">
+          <span class="label">Asset Type</span>
+          <div class="value">Laptop</div>
+        </div>
+
+        <div class="field">
+          <span class="label">Status</span>
+          <div class="value">
+            <span class="status">Allocated</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="label">Make &amp; Model</span>
+          <div class="value">
+            HP : HP ZBook 15 G5 Mobile Workstation
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="label">Serial No.</span>
+          <div class="value">5CD8387YT7</div>
+        </div>
+
+        <div class="field">
+          <span class="label">Employee</span>
+          <div class="value">Nidhi.Vakil</div>
+        </div>
+
+        <div class="field">
+          <span class="label">Department</span>
+          <div class="value">IT Development</div>
+        </div>
+
+        <div class="field">
+          <span class="label">Location</span>
+          <div class="value">Ahmedabad HO</div>
+        </div>
+
+        <div class="field">
+          <span class="label">Allocation Date</span>
+          <div class="value">30-11-2026</div>
+        </div>
+
+        <div class="field">
+          <span class="label">Processor</span>
+          <div class="value">I5 8th Gen (4 Graphics)</div>
+        </div>
+
+        <div class="field">
+          <span class="label">Memory</span>
+          <div class="value">24 GB</div>
+        </div>
+
+        <div class="field">
+          <span class="label">Storage</span>
+          <div class="value">1500 GB</div>
+        </div>
+
+        <div class="field">
+          <span class="label">Can Carry</span>
+          <div class="value">Yes</div>
+        </div>
+
       </section>
+
     </main>
-    <footer>Asset record recreated from the supplied one-page PDF. Verify details against the original before official use.</footer>
+
+    <footer>
+      Asset record recreated from the supplied PDF.
+      Verify details against the original before official use.
+    </footer>
+
   </article>
+
+  <!-- JavaScript -->
 
   <script>
     "use strict";
 
-    // Both actions open the browser's print dialog.
-    // For Save as PDF, select "Save as PDF" as the printer/destination.
-    const printButton = document.getElementById("printBtn");
-    const savePdfButton = document.getElementById("savePdfBtn");
+    const printButton =
+      document.getElementById("printBtn");
+
+    const savePdfButton =
+      document.getElementById("savePdfBtn");
 
     function openPrintDialog() {
       window.print();
     }
 
-    printButton.addEventListener("click", openPrintDialog);
-    savePdfButton.addEventListener("click", openPrintDialog);
+    // Print button
+    printButton.addEventListener(
+      "click",
+      openPrintDialog
+    );
+
+    // Save as PDF button
+    savePdfButton.addEventListener(
+      "click",
+      openPrintDialog
+    );
+
   </script>
+
 </body>
 </html>
